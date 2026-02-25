@@ -63,8 +63,8 @@ ffmpeg -i in.flv -vf subtitles=in.ass -c:v libx264 -crf 18 -preset slow -c:a aac
 
 1. 克隆或下载本项目
 ```bash
-git clone https://github.com/TTZW1001/subtitle-burner.git
-cd subtitle-burner
+git clone https://github.com/TTZW1001/ffmpeg-burn-subtitle.git
+cd ffmpeg-burn-subtitle
 ```
 
 2. 确认 FFmpeg 已正确安装
@@ -203,5 +203,6 @@ ffmpeg -i in.flv -vf subtitles=in.ass -c:v libx264 -crf 18 -preset slow -c:a aac
 **Made with ❤️ by [TTZW1001](https://github.com/TTZW1001)**
 
 如果觉得有用，请点个 ⭐ Star 吧！
+
 
 </div>
